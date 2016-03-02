@@ -1,1 +1,2 @@
-Welcome to the 3D wiki!
+We are newbies in 'hello world'.
+We prepare future coding interview on every Monday and Wednesday at NEXT.

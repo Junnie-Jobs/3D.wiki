@@ -18,7 +18,7 @@ http://euler.synap.co.kr/prob_list.php?pg=1
 https://www.quora.com/Where-can-I-find-difficult-algorithm-data-structure-problems  
 Quora에 올라 온, 자료구조 공부할 수 있는 링크들 총망라 
 
-### how to prepared coding interview
+### how to prepare coding interview
 <코딩인터뷰 완전분석>  
 http://book.naver.com/bookdb/price.nhn?bid=6986417   
 어떻게 준비해야할 지, 코딩인터뷰가 뭐고 왜하는지 1도 모를 때 큰 도움이 되었다!  

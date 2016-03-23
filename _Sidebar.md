@@ -10,6 +10,7 @@
 # 자료구조/알고리즘
 -[[ Stack | 월요일에쓴위키제목 ]]
 - [[ LinkedList Java Collection | LinkedList Java Collection ]]
+- [[ Tree와 BST | Tree와 BST ]]
 
 ## 참고자료
 - [[ References | References ]]

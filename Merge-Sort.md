@@ -41,6 +41,7 @@ public int[] merge(int[] left, int[] right, int[] result){
 ````
 
 
+동준
 ````{.java}
 
 public void divideAndMerge(int[] arr, int left, int right){

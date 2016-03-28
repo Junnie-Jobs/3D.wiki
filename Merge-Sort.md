@@ -84,3 +84,50 @@ private void merge(int[] arr, int left, int mid, int right){
 }
 
 ````
+
+키붐
+````{./java}
+public void mergeSort(int[] arr, int left, int right){
+	if(arr==null || arr.length<0 || right-left<0 || right<0 || left<0){
+		System.out.println("파라미터 오류");
+		return;
+	}
+	if(arr.length <=1){
+		return;
+	}
+	if(right-left==0){
+		return;
+	}
+	int mid = left + (right-left)/2;
+	
+	mergeSort(arr, left, mid);
+	mergeSort(arr, mid+1, right);
+	merge(arr, left, mid, right);
+		
+}
+public void merge(int[] arr, int left, int mid, int right){
+	if(arr==null){
+		return;
+	}
+	int[] temp = new int[arr.length];
+	int tempIdx = left;
+	int leftIdx = left;
+	int rightIdx = mid+1;
+	while(leftIdx<=mid && rightIdx<=right){
+		if(arr[leftIdx]<arr[rightIdx]){
+			temp[tempIdx++] = arr[leftIdx++];
+			continue;
+		}			
+		temp[tempIdx++] = arr[rightIdx++];	
+	}
+	while(leftIdx<=mid){
+		temp[tempIdx++] = arr[leftIdx++];
+	}
+	while(rightIdx<=right){
+		temp[tempIdx++] = arr[rightIdx++];
+	}
+	for(int i=left ; i<=right ; i++){
+		arr[i] = temp[i];
+	}
+}
+````

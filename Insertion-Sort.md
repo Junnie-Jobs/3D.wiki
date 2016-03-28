@@ -36,7 +36,8 @@ public void insertSort(int[] arr){
 		arr[j+1] = num;
 	}
 }
-////////////////////////////////////////////////////////
+
+````
 public void insertSort(int[] arr){
 	int j;
 	for(int i=1; i<arr.length; i++)
@@ -57,6 +58,7 @@ public void insertSort(int[] arr){
 ````
 
 ````{./java}
+기붐
 	public void insertionSort (int[] arr){
 		/* 인자로 넘겨받은 배열이 null이거나, 정렬할 필요 없는 사이즈일 때 */
 		if(arr==null || arr.length<=1){

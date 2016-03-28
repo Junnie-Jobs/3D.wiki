@@ -22,3 +22,36 @@ public void insertionSort(int[] arr){
 	}
 }
 ````
+
+````{.java}
+public void insertSort(int[] arr){
+	for(int i=1; i<arr.length; i++){
+		int num = arr[i]; 	//현재 원소의 값 저장
+		int j = i-1;
+		while(j>=0 && num<arr[j]){
+			
+				arr[j+1] = arr[j];
+				j--;
+		}
+		arr[j+1] = num;
+	}
+}
+////////////////////////////////////////////////////////
+public void insertSort(int[] arr){
+	int j;
+	for(int i=1; i<arr.length; i++)
+	{
+		int num = arr[i];
+		for( j=i-1 ; j>=0 ; j--)
+		{
+			if(arr[j]>num)				
+				arr[j+1] = arr[j];
+			else
+				break;
+		}
+		arr[j+1] = num;		
+	
+	}
+}
+
+````

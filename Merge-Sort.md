@@ -39,3 +39,47 @@ public int[] merge(int[] left, int[] right, int[] result){
 	return result;
 }
 ````
+
+
+````{.java}
+
+public void divideAndMerge(int[] arr, int left, int right){
+	int mid;
+	if(arr == null || arr.length<0)
+		return;
+	if(arr.length <=1)
+		return;
+	if(left<right){ //left가 작다는 것은 더 나눌 수 있다는 의미
+		mid = left+(right-left)/2;
+		divideAndMerge(arr, left, mid); // left~mid에 위치한 데이터 정렬!
+		divideAndMerge(arr, mid+1, right); // mid+1~right에 위치한 데이터 정렬!
+		merge(arr, left, mid, right); // 정렬된 두 배열 병합
+	}
+}
+private void merge(int[] arr, int left, int mid, int right){
+	int fIdx=left;
+	int rIdx=mid+1;
+	int[] sortArr = new int[arr.length];
+	int sIdx=left;
+	int i;
+	if(arr == null)
+		return;
+	while(fIdx <= mid && rIdx <= right){
+		if(arr[fIdx] <= arr[rIdx])
+			sortArr[sIdx++] = arr[fIdx++];
+		else
+		    sortArr[sIdx++] = arr[rIdx++];		
+	}
+	if(fIdx > mid){
+		for(i = rIdx; i<right; i++,sIdx++)
+			sortArr[sIdx] = arr[i];
+	}
+	else{
+		for(i = fIdx; i<mid; i++,sIdx++)			
+			sortArr[sIdx] = arr[i];
+	}
+	for(i=left; i<right; i++)
+		arr[i] = sortArr[i];
+}
+
+````

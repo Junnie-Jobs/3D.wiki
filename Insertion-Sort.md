@@ -36,7 +36,7 @@ public void insertSort(int[] arr){
 		arr[j+1] = num;
 	}
 }
-
+````
 ````
 public void insertSort(int[] arr){
 	int j;
@@ -54,7 +54,6 @@ public void insertSort(int[] arr){
 	
 	}
 }
-
 ````
 
 ````{./java}

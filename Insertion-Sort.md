@@ -55,3 +55,24 @@ public void insertSort(int[] arr){
 }
 
 ````
+
+````{./java}
+	public void insertionSort (int[] arr){
+		/* 인자로 넘겨받은 배열이 null이거나, 정렬할 필요 없는 사이즈일 때 */
+		if(arr==null || arr.length<=1){
+			return;
+		}
+		/* 1번째 원소부터 끝까지 아래 내용을 반복 */
+		for(int idx=1 ; idx<arr.length ; idx++){
+			int key = arr[idx];
+			int preIdx = idx-1;		// preIdx : key값이 들어갈 인덱스의 앞
+			/* preIdx의 위치를 찾을 때까지 preIdx의 원소를 오른쪽으로 당기고, preIdx의 값을 1씩 줄여나감.  */
+			while(preIdx>=0 && arr[preIdx]>key){
+				arr[preIdx+1] = arr[preIdx];
+				preIdx--;	
+			}
+			arr[preIdx+1] = key;
+		}
+		return arr;
+	}
+````

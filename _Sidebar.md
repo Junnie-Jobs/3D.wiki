@@ -12,6 +12,7 @@
 - [[ LinkedList Java Collection | LinkedList Java Collection ]]
 - [[ Tree와 BST | Tree와 BST ]]
 - [[ Insertion Sort | Insertion Sort ]]
+- [[ Merge Sort | Merge Sort ]]
 
 ## 참고자료
 - [[ References | References ]]

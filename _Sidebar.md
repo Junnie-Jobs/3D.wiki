@@ -15,7 +15,7 @@
 - [[ Merge Sort | Merge Sort ]]
 - [[ Sort KeyWord | Sort KeyWord ]]
 - [[ Radix Sort | Radix Sort ]]
-
+- [[ bubbleSort | bubbleSort ]]
 
 ## 참고자료
 - [[ References | References ]]

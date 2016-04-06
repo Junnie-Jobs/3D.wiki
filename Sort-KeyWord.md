@@ -6,7 +6,7 @@ Insertion Sort
 * 2번째자리 아이[=key]부터 시작해서  <- 앞으로 비교해 나감. 
 * 큰애가 있으면 뒤로 보내주고 다 끝나면 prev+1 자리에 key를 넣어줌
 ![](https://github.com/Junnie-Jobs/3D/blob/master/image/C8CC694E-7014-46BA-998B-7E5C7079AF60.png?raw=true)
-
+![](https://github.com/Junnie-Jobs/3D/blob/master/image/insertion2.jpg?raw=true)
 Count Sort 
 * 문닫고 들어온 애를 자리에 앉히고, --마이너스해주자!
 * 0-k 사이의 정수가 있을 때 k = O(n) 시간으로 정렬 

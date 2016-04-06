@@ -5,7 +5,8 @@ Insertion Sort
 * 꼽사리 Sort
 * 2번째자리 아이[=key]부터 시작해서  <- 앞으로 비교해 나감. 
 * 큰애가 있으면 뒤로 보내주고 다 끝나면 prev+1 자리에 key를 넣어줌
-![96ed8c1b-16cc-4c8c-92d2-07db2d3eda6d](https://cloud.githubusercontent.com/assets/11879870/14318319/367ccde0-fc47-11e5-9bd4-e1aa9709db64.jpeg)
+![96ed8c1b-16cc-4c8c-92d2-07db2d3eda6d](https://cloud.githubusercontent.com/assets/11879870/14318344/560d6156-fc47-11e5-86aa-f3945b50b5d6.jpeg)
+
 
 Count Sort 
 * 문닫고 들어온 애를 자리에 앉히고, --마이너스해주자!

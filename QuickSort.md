@@ -2,32 +2,33 @@
 
 ----------
 ````{.java}
-public void quickSort(Integer[] arr, Integer start, Integer end){
-	if(start < end){
-		Integer pivotIdx = partition(arr,start,end);
-		quickSort(arr,start,pivotIdx-1);
-		quickSort(arrt,pivoitIdx+1,end);
+public static void quickSort(Integer[] input, Integer start, Integer end){
+	if( input == null || input.length <= 1) {
+		return;
+	}
+	if(start < end) {
+	        Integer pivot = partition(input, start, end);
+		quickSort(input,start,pivot-1);
+		quickSort(input,pivot+1,end);
 	}
 }
-
-public Integer partition(Integer[] arr, Integer lowIdx, Integer highIdx){
-	Integer pivotItem = arr[highIdx];
-	//LastLowIdx = -1로 시작해도 좋은걸까?
-	Integer LastLowIdx = lowIdx - 1;
-	for(Integer checkIdx = lowIdx; checkIdx < highIdx -1; checkIdx++){
+public static Integer partition(Integer[] arr, Integer smallIdx, Integer biggerIdx){
+	Integer pivotItem = arr[biggerIdx];
+	Integer lastSmallIdx = smallIdx - 1;
+	for(Integer checkIdx = smallIdx ; checkIdx <= biggerIdx - 1; checkIdx++){	
 		if(arr[checkIdx] < pivotItem){
-			LastLowIdx = LastLowIdx + 1;
-			swap(arr,LastLowIdx,checkIdx);
+			lastSmallIdx = lastSmallIdx +1;
+			swap(arr, lastSmallIdx, checkIdx);
 		}
 	}
-	swap(arr,LastLowIdx+1,highIdx);
+	swap(arr, lastSmallIdx +1, biggerIdx);
+	return lastSmallIdx+1;
 }
-
-public void swap(Integer[] arr,Integer i, Integer j){
+public static void swap(Integer[] arr, Integer i, Integer j) {
 	Integer temp = arr[i];
 	arr[i] = arr[j];
 	arr[j] = temp;
-} 
+}
 ````
 
 * JAVA에서 static 변수, 메소드는 class가 만들어지기 전부터 heap영역의 static 영역에 생김.

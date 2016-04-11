@@ -33,6 +33,6 @@ public static void swap(Integer[] arr, Integer i, Integer j) {
 
 * JAVA에서 static 변수, 메소드는 class가 만들어지기 전부터 heap영역의 static 영역에 생김.
 
-* static ???
+* JAVA static ???
 http://rockdrumy.tistory.com/214
 http://stackoverflow.com/questions/8387989/where-is-a-static-method-and-a-static-variable-stored-in-java-in-heap-or-in-sta

@@ -17,6 +17,7 @@
 - [[ Radix Sort | Radix Sort ]]
 - [[ bubbleSort | bubbleSort ]]
 - [[ stable sort란? | stable sort란?]]
+- [[ QuickSort | QuickSort ]]
 
 ## 참고자료
 - [[ References | References ]]
